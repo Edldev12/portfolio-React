@@ -196,6 +196,74 @@
   box-shadow: 0 0 15px rgba(0, 210, 255, 0.2);
 }
 
+/* FORM VALIDATION */
+
+.form-group input:invalid:not(:placeholder-shown),
+.form-group textarea:invalid:not(:placeholder-shown) {
+  border-color: #ef4444;
+}
+
+.form-group input:focus-visible,
+.form-group textarea:focus-visible,
+.submit-btn:focus-visible {
+  outline: 2px solid var(--accent-cyan);
+  outline-offset: 3px;
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 130px;
+}
+
+/* DISABLED BUTTON */
+
+.submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* ERROR MESSAGE */
+
+.error-message {
+  color: #f87171;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+/* RESPONSIVE IMPROVEMENTS */
+
+@media (max-width: 600px) {
+  .contact-section {
+    margin: 35px auto;
+    padding: 0 16px;
+  }
+
+  .contact-section h2 {
+    font-size: 1.8rem;
+  }
+
+  .contact-intro {
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+
+  .contact-form-wrapper {
+    padding: 20px;
+  }
+
+  .contact-info p {
+    padding: 16px;
+    font-size: 0.9rem;
+    flex-wrap: wrap;
+  }
+
+  .submit-btn {
+    width: 100%;
+  }
+}
+
 /* RESPONSIVE DESIGN */
 @media (max-width: 850px) {
   .contact-container {

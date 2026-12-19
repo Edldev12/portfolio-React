@@ -121,7 +121,7 @@ function Contact() {
           <p>
             🔗 <strong>LinkedIn:</strong>{" "}
             <a
-              href="https://www.linkedin.com/in/edlawit-tsegaye-teshome-a94474421/"
+              href="https://www.linkedin.com/in/edlawit-tsegaye/"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -134,7 +134,7 @@ function Contact() {
         <div className="contact-form-wrapper">
 
           {status === "success" ? (
-            <div className="success-message" role="status">
+            <div className="success-message" role="status" aria-live="polite">
               <p>
                 ✅ Thank you! Your message has been sent successfully.
               </p>
