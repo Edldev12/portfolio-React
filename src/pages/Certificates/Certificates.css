@@ -39,14 +39,43 @@
 }
 
 /* GRID LAYOUT */
+
 .certificate-container {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
   gap: 25px;
+  align-items: start;
+}
+
+/* Compact Internship Experience Card */
+.experience-card {
+  position: relative;
+  width: 100%;
+  min-height: 0;
+  height: auto;
+  align-self: start;
+  grid-column: 1 / -1;
+  margin-bottom: 15px;
+}
+
+
+.experience-card .certificate-placeholder {
+  height: 90px;
+  font-size: 2.5rem;
+  margin-bottom: 12px;
+}
+
+.experience-card h3 {
+  margin-bottom: 8px;
+}
+
+.experience-card p {
+  margin-bottom: 8px;
 }
 
 /* BASE CARD STYLING */
 .certificate-card {
+  gap: 8px;
   background: var(--card-bg);
   border: 1px solid var(--border-glow);
   border-radius: 12px;
@@ -58,7 +87,7 @@
 }
 
 .certificate-card:hover {
-  transform: translateY(-6px);
+  transform: translateY(-10px);
   border-color: var(--accent-cyan);
   box-shadow: 0 8px 25px rgba(0, 210, 255, 0.3);
 }
@@ -67,7 +96,8 @@
 .certificate-card img {
   width: 100%;
   height: 200px;
-  object-fit: cover;
+  object-fit: contain;
+  background: rgba(255, 255, 255, 0.04);
   border-radius: 8px;
   border: 1px solid var(--border-glow);
   margin-bottom: 15px;
@@ -130,8 +160,31 @@
 }
 
 /* RESPONSIVE BREAKPOINT */
-@media (max-width: 640px) {
+@media (max-width: 768px) {
+  .certificates-section {
+    padding: 0 16px;
+  }
+
+  .certificates-section h2 {
+    font-size: 1.7rem;
+  }
+
+  .certificate-container {
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 18px;
+  }
+}
+
+@media (max-width: 480px) {
   .certificate-container {
     grid-template-columns: 1fr;
+  }
+
+  .certificate-card {
+    padding: 16px;
+  }
+
+  .certificate-card h3 {
+    font-size: 1.15rem;
   }
 }
