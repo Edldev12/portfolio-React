@@ -34,20 +34,10 @@ function Skills() {
 
                   <span>{skill.name}</span>
                 </div>
-
-                <span className="skill-level">
-                  {skill.level}%
-                </span>
               </div>
 
-              {/* Progress bar */}
-              <div className="skill-progress">
-                <div
-                  className="skill-progress-bar"
-                  style={{
-                    width: `${skill.level}%`,
-                  }}
-                />
+              <div className="skill-category">
+                {skill.category}
               </div>
             </div>
           );

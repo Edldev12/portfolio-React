@@ -140,62 +140,35 @@
   filter: drop-shadow(0 0 7px currentColor);
 }
 
+
 /* =====================================================
-   PERCENTAGE
+   SKILL CATEGORY
 ===================================================== */
 
-.skill-level {
-  color: var(--text-secondary);
+.skill-category {
+  display: inline-flex;
+  align-items: center;
 
-  font-size: 0.75rem;
+  margin-top: 12px;
+  padding: 5px 12px;
 
+  border: 1px solid rgba(0, 210, 255, 0.2);
+  border-radius: 20px;
+
+  background: rgba(0, 210, 255, 0.08);
+
+  color: var(--accent-blue);
+
+  font-size: 0.7rem;
   font-weight: 600;
+
+  letter-spacing: 0.3px;
+  transition: all 0.3s ease;
 }
 
-/* =====================================================
-   PROGRESS BAR
-===================================================== */
-
-.skill-progress {
-  width: 100%;
-
-  height: 5px;
-
-  background: #17233b;
-
-  border-radius: 10px;
-
-  overflow: hidden;
-}
-
-/* =====================================================
-   PROGRESS
-===================================================== */
-
-.skill-progress-bar {
-  height: 100%;
-
-  border-radius: 10px;
-
-  background: linear-gradient(90deg,
-      #0072ff,
-      #00d2ff);
-
-  box-shadow:
-    0 0 8px rgba(0, 210, 255, 0.55);
-
-  transition:
-    width 1.2s ease;
-}
-
-/* =====================================================
-   HOVER EFFECT
-===================================================== */
-
-.skill-item:hover .skill-progress-bar {
-  box-shadow:
-    0 0 10px rgba(0, 210, 255, 0.8),
-    0 0 20px rgba(0, 210, 255, 0.25);
+.skill-item:hover .skill-category {
+  background: rgba(0, 210, 255, 0.15);
+  border-color: var(--accent-blue);
 }
 
 /* =====================================================
