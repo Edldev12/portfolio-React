@@ -18,15 +18,6 @@ function Projects() {
 
   const projects = [
     {
-      title: "🍽️ Addis Eats",
-      image: AddisEatsImage,
-      description:
-        "A food-ordering React application for browsing dishes, searching by category, managing favorites and cart items, signing in, and placing orders.",
-      technology: "React, Zustand, React Router, JavaScript",
-      github: "https://github.com/Edldev12/addis_eats_react",
-      demo: "https://addis-eats-react-beryl.vercel.app/",
-    },
-    {
       title: "📋 TaskFlow — Team Task Board",
       image: taskflowImage,
       description:
@@ -52,6 +43,15 @@ function Projects() {
       technology: "React, JavaScript, CSS",
       github: "https://github.com/Edldev12/FUTURE_FS_03",
       demo: "https://future-fs-03-rouge-ten.vercel.app/",
+    },
+    {
+      title: "🍽️ Addis Eats",
+      image: AddisEatsImage,
+      description:
+        "A food-ordering React application for browsing dishes, searching by category, managing favorites and cart items, signing in, and placing orders.",
+      technology: "React, Zustand, React Router, JavaScript",
+      github: "https://github.com/Edldev12/addis_eats_react",
+      demo: "https://addis-eats-react-beryl.vercel.app/",
     },
     {
       title: "🛒 Ecommerce Project",
@@ -163,15 +163,6 @@ function Projects() {
       technology: "Next.js, React, TypeScript, Tailwind CSS",
       //github: "https://github.com/Edldev12/eccommerce",
       demo: "https://be-xpert-store-sigma.vercel.app/",
-    },
-    {
-      title: "📋 TaskFlow — Team Task Board",
-      description:
-        "A collaborative team task management application developed as a team project. Contributed to task management features, calendar functionality, testing, GitHub collaboration, and CI workflow.",
-      technology: "React, JavaScript, Vite, Vitest",
-      github: "https://github.com/Edldev12/taskflow-team-board",
-      demo: "https://taskflow-team-board-virid.vercel.app/",
-      projectType: "Team Project",
     },
     {
       title: "🚗 Sheggar Wheels",
