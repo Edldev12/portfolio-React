@@ -9,6 +9,9 @@ import chatbotImage from "../../assets/chatbot.png";
 import snakeImage from "../../assets/snake game.jpg";
 import EdlshopImage from "../../assets/Edl Shop.png";
 import SheggerWheel from "../../assets/Sheger wheel.png"
+import taskflowImage from "../../assets/team.png";
+import crmImage from "../../assets/dashboard.png";
+import gymWebsiteImage from "../../assets/gym-website.png";
 
 function Projects() {
   const [showAll, setShowAll] = useState(false);
@@ -24,6 +27,33 @@ function Projects() {
       demo: "https://addis-eats-react-beryl.vercel.app/",
     },
     {
+      title: "📋 TaskFlow — Team Task Board",
+      image: taskflowImage,
+      description:
+        "A collaborative task management application featuring task organization, calendar views, team workflows, persistent local storage, and mock API interactions.",
+      technology: "React, JavaScript, Vite, Vitest",
+      github: "https://github.com/Edldev12/taskflow-team-board",
+      demo: "https://taskflow-team-board-virid.vercel.app/",
+    },
+    {
+      title: "📊 Future CRM — Client Lead Management System",
+      image: crmImage,
+      description:
+        "A full-stack CRM application for managing customer leads, tracking statuses, recording notes, organizing follow-ups, and viewing dashboard analytics.",
+      technology: "React, Node.js, Express.js, MySQL",
+      github: "https://github.com/Edldev12/FUTURE_FS_02",
+      demo: null,
+    },
+    {
+      title: "💪 Muscle Fitness Gym — Business Website Concept",
+      image: gymWebsiteImage,
+      description:
+        "A responsive website concept for a local fitness business, showcasing gym services, membership information, trainer profiles, and contact information.",
+      technology: "React, JavaScript, CSS",
+      github: "https://github.com/Edldev12/FUTURE_FS_03",
+      demo: "https://future-fs-03-rouge-ten.vercel.app/",
+    },
+    {
       title: "🛒 Ecommerce Project",
       image: EcommerceImage,
       description:
@@ -37,17 +67,10 @@ function Projects() {
       image: chatbotImage,
       description:
         "A full-stack AI chatbot built with React, Vite, Node.js, and Express, featuring Groq-powered responses, user authentication, and session management.",
-      technologies: [
-        "React",
-        "Vite",
-        "JavaScript",
-        "Node.js",
-        "Express.js",
-        "Groq API",
-        "SQLite"
-      ],
+      technology:
+        "React, Vite, JavaScript, Node.js, Express.js, Groq API, SQLite",
       github: "https://github.com/Edldev12/Chatbot",
-      live: "https://chatbot-git-main-edlawit-tsegaye.vercel.app",
+      demo: "https://chatbot-git-main-edlawit-tsegaye.vercel.app/",
     },
     {
       title: "🍹 Comodo Juice House",
@@ -57,6 +80,15 @@ function Projects() {
       technology: "HTML, CSS, JavaScript, LocalStorage",
       github: "https://github.com/Edldev12/Comodo-juice-house",
       demo: "https://edldev12.github.io/Comodo-juice-house/",
+    },
+    {
+      title: "🚀 Task Management API",
+      description:
+        "A RESTful backend API developed with NestJS and TypeScript, using modular architecture and environment configuration. Currently in development.",
+      technology: "Node.js, TypeScript, NestJS",
+      github: "https://github.com/Edldev12/task-management-api",
+      demo: null,
+      projectType: "Personal Project",
     },
     {
       title: "🧮 Calculator Web App",
@@ -130,7 +162,16 @@ function Projects() {
         "A modern e-commerce web application featuring product browsing, shopping cart functionality, user authentication, and an admin dashboard.",
       technology: "Next.js, React, TypeScript, Tailwind CSS",
       //github: "https://github.com/Edldev12/eccommerce",
-      demo: "be-xpert-store-sigma.vercel.app",
+      demo: "https://be-xpert-store-sigma.vercel.app/",
+    },
+    {
+      title: "📋 TaskFlow — Team Task Board",
+      description:
+        "A collaborative team task management application developed as a team project. Contributed to task management features, calendar functionality, testing, GitHub collaboration, and CI workflow.",
+      technology: "React, JavaScript, Vite, Vitest",
+      github: "https://github.com/Edldev12/taskflow-team-board",
+      demo: "https://taskflow-team-board-virid.vercel.app/",
+      projectType: "Team Project",
     },
     {
       title: "🚗 Sheggar Wheels",
