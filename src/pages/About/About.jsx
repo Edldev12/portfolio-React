@@ -10,20 +10,25 @@ function About() {
 
         <div className="about-content">
           <p>
-            I am a Software Engineering student at
-            Adama Science and Technology University.
-            I started my studies in 2024.
+            I am a Software Engineering student at Adama Science and
+            Technology University (ASTU), passionate about building
+            practical software solutions and continuously improving
+            my engineering skills.
           </p>
 
           <p>
-            I enjoy learning new technologies, solving
-            programming problems, and building web applications.
+            I work with Java, Python, JavaScript, React, and MySQL.
+            I am currently expanding my knowledge of backend development
+            with Node.js, TypeScript, and NestJS, while exploring
+            ERP development with Python and Odoo.
           </p>
 
           <p>
-            My goal is to become a professional Full-Stack
-            Software Developer and contribute to impactful
-            software projects.
+            My interests include Backend Development, Full-Stack
+            Development, Data Structures and Algorithms, Software
+            Architecture, and ERP systems. My goal is to become
+            a skilled Software Engineer specializing in building
+            reliable and impactful software solutions.
           </p>
         </div>
       </section>
@@ -32,8 +37,8 @@ function About() {
 
       <section id="stats" className="stats">
         <div className="stat-card">
-          <h2>10+</h2>
-          <p>Projects Completed</p>
+          <h2>17+</h2>
+          <p>Projects & Contributions</p>
         </div>
 
         <div className="stat-card">
